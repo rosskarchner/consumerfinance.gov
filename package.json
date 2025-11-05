@@ -23,9 +23,9 @@
     "@csstools/postcss-sass": "5.1.1",
     "@csstools/sass-import-resolve": "1.0.0",
     "autoprefixer": "10.4.20",
-    "esbuild": "0.24.2",
+    "esbuild": "0.25.1",
     "fancy-log": "2.0.0",
-    "highcharts": "7.2.2",
+    "highcharts": "11.4.8",
     "lodash.clonedeep": "4.5.0",
     "lodash.throttle": "4.1.1",
     "number-to-words": "1.2.4",
@@ -57,7 +57,7 @@
     "postcss-replace": "2.0.1",
     "postcss-scss": "4.0.9",
     "prettier": "3.4.2",
-    "snyk": "1.1295.2",
+    "snyk": "1.1297.3",
     "source-map": "0.7.4",
     "stylelint": "16.14.1",
     "stylelint-config-standard-scss": "14.0.0"
@@ -75,6 +75,10 @@
   },
   "prettier": {
     "singleQuote": true
+  },
+  "resolutions": {
+    "@babel/helpers": "7.26.10",
+    "@eslint/plugin-kit": "0.3.4"
   },
   "snyk": true,
   "type": "module",
